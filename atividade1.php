@@ -3,10 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Atividade 1</title>
 </head>
 <body>
-    <form>
+    <div class="container">
+        <h1>Atividade 1</h1>
+        <form>
     <label> Numero 1: </label> 
     <input type="number" name="number1" id="number1" placeholder="Escolha um número" />
     
@@ -17,6 +20,8 @@
     <button type="submit">Enviar</button> 
 
     </form>
+        <a href="index.php" class="back-button">Voltar para o Início</a>
+    </div>
 </body>
 </html>
 
